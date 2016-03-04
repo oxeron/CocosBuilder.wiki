@@ -10,4 +10,5 @@ TODO:
 - check update cocos2d menu
 - default icons for cocos2d exported projects
 - remove "published-iOS" and "res" folders ?
+- remove unwanted schemes from cocos2d/openAL/Chipmunk/SSZip in the Xcode exported project ?
 - integrate cocos2d updater inside SB
