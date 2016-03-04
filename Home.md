@@ -4,4 +4,10 @@ TODO:
 - ~~get rid of SpriteKit engine code~~ Done in 1.5.0-alpha2
 - ~~get rid of Android support~~ Done in 1.5.0-alpha2
 - ~~double click on resources makes application crash~~ Done in 1.5.0-alpha2
+- build Mac version of cocos2d exported project
+- remove unwanted schemes from exported Xcode project 
+- test swift export 
+- check update cocos2d menu
+- default icons for cocos2d exported projects
+- remove "published-iOS" and "res" folders ?
 - integrate cocos2d updater inside SB
