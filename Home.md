@@ -12,4 +12,5 @@ TODO:
 - remove "published-iOS" and "res" folders ?
 - remove unwanted schemes from cocos2d/openAL/Chipmunk/SSZip in the Xcode exported project ?
 - build_distribution -tests True
+- Menu documents > Edit stage size greyed ?
 - integrate cocos2d updater inside SB
