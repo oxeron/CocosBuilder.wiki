@@ -18,3 +18,4 @@ TODO:
 - integrate cocos2d updater inside SB
 - add "Select parent"
 - make a public website with documentation from "https://www.makeschool.com/docs/?source=mgwu#!/cocos2d/1.4/getting-started/getting-started-spritebuilder"
+- importer les commits du repo spritebuilder/Spritebuilder depuis 7/01/2015 f2b9f9d
