@@ -17,3 +17,4 @@ TODO:
 - Menu documents > Edit stage size greyed ?
 - integrate cocos2d updater inside SB
 - add "Select parent"
+- make a public website with documentation from "https://www.makeschool.com/docs/?source=mgwu#!/cocos2d/1.4/getting-started/getting-started-spritebuilder"
