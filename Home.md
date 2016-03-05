@@ -4,7 +4,8 @@ TODO:
 - ~~get rid of SpriteKit engine code~~ Done in 1.5.0-alpha2
 - ~~get rid of Android support~~ Done in 1.5.0-alpha2
 - ~~double click on resources makes application crash~~ Done in 1.5.0-alpha2
-- build Mac version of cocos2d exported project
+- ~~build Mac version of cocos2d exported project~~ Done in 1.5.0-alpha3
+- ~~correct "Select Behind" crashing~~ Done in 1.5.0-alpha3
 - remove unwanted schemes from exported Xcode project 
 - test swift export 
 - check update cocos2d menu
@@ -14,5 +15,4 @@ TODO:
 - build_distribution -tests True
 - Menu documents > Edit stage size greyed ?
 - integrate cocos2d updater inside SB
-- correct "Select Behind" crashing
 - add "Select parent"
