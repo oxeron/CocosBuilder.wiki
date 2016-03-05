@@ -14,3 +14,5 @@ TODO:
 - build_distribution -tests True
 - Menu documents > Edit stage size greyed ?
 - integrate cocos2d updater inside SB
+- correct "Select Behind" crashing
+- add "Select parent"
