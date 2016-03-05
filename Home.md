@@ -6,6 +6,7 @@ TODO:
 - ~~double click on resources makes application crash~~ Done in 1.5.0-alpha2
 - ~~build Mac version of cocos2d exported project~~ Done in 1.5.0-alpha3
 - ~~correct "Select Behind" crashing~~ Done in 1.5.0-alpha3
+- add Tv OS target
 - add variables for websites, twitter accounts, URL, etc ...
 - remove unwanted schemes from exported Xcode project 
 - test swift export 
